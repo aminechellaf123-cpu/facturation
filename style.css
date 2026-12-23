@@ -1,0 +1,444 @@
+/* ===== GENERAL =====
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #0f172a;
+    padding: 40px 20px;
+}
+
+/* ===== FACTURE ===== */
+/* 
+h2 {
+    max-width: 900px;
+    margin: 0 auto 25px;
+    font-size: 28px;
+    color: #2563eb;
+    text-align: center;
+}
+
+p {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 12px 20px;
+    background-color: white;
+    font-size: 15px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+p:first-of-type {
+    border-radius: 8px 8px 0 0;
+    margin-top: 20px;
+}
+
+p:last-of-type {
+    border-radius: 0 0 8px 8px;
+    margin-bottom: 30px;
+}
+
+strong {
+    color: #334155;
+} */
+
+/* ===== TABLE ===== */
+/* 
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+    padding: 16px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background-color: #f8fafc;
+} */
+
+/* ===== TOTAL ===== */
+/* 
+tr:last-child {
+    background-color: #eff6ff;
+}
+
+tr:last-child th {
+    background-color: #0f172a;
+    color: white;
+    font-size: 16px;
+}
+
+/* ===== BUTTON RETOUR ===== */
+
+/* a {
+    display: block;
+    width: fit-content;
+    margin: 25px auto;
+    padding: 12px 24px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+} */
+
+/* ===== RESPONSIVE ===== */
+/*
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 10px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px 6px;
+        font-size: 11px;
+    }
+
+    p {
+        font-size: 13px;
+        padding: 10px;
+    }
+}  */
+
+
+
+
+/* =================================
+   1. GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F1F5F9;
+    color: #0F172A;
+    padding: 35px;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #0F172A;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 26px;
+    color: #2563EB;
+}
+
+/* =================================
+   2. CONTAINER
+================================= */
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* =================================
+   3. FORMULAIRES
+================================= */
+
+form {
+    max-width: 650px;
+    margin: 25px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #334155;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    background-color: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+}
+
+/* =================================
+   4. BOUTONS
+================================= */
+
+button {
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1D4ED8;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   5. LIENS
+================================= */
+
+a {
+    color: #2563EB;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Bouton retour */
+
+.retour {
+    display: inline-block;
+    background-color: #64748B;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.retour:hover {
+    background-color: #475569;
+    color: white;
+    text-decoration: none;
+}
+
+/* =================================
+   6. TABLEAUX
+================================= */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin: 25px auto;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+th {
+    background-color: #0F172A;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 13px 15px;
+    border-bottom: 1px solid #E2E8F0;
+    font-size: 14px;
+}
+
+tr:hover td {
+    background-color: #F8FAFC;
+}
+
+/* =================================
+   7. ACTIONS TABLEAU
+================================= */
+
+td a {
+    display: inline-block;
+    margin: 3px;
+    padding: 7px 12px;
+    border-radius: 5px;
+    background-color: #2563EB;
+    color: white;
+    font-size: 12px;
+}
+
+td a:hover {
+    background-color: #1D4ED8;
+    text-decoration: none;
+}
+
+/* =================================
+   8. PAGE D'ACCUEIL
+================================= */
+
+.menu {
+    max-width: 900px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.menu a {
+    display: block;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    color: #0F172A;
+    font-size: 17px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: #2563EB;
+    color: white;
+    transform: translateY(-5px);
+    text-decoration: none;
+}
+
+/* =================================
+   9. INFORMATIONS FACTURE
+================================= */
+
+.info-facture {
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.info-facture p {
+    padding: 8px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* =================================
+   10. TOTAL FACTURE
+================================= */
+
+.total {
+    background-color: #EFF6FF;
+    font-weight: bold;
+    color: #2563EB;
+}
+
+/* =================================
+   11. MESSAGES
+================================= */
+
+.success {
+    background-color: #DCFCE7;
+    color: #166534;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+.error {
+    background-color: #FEE2E2;
+    color: #991B1B;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+
+/* =================================
+   12. RESPONSIVE
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+}
